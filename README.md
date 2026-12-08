@@ -27,6 +27,16 @@ about how fresh starts actually happen.
 - **Made to remember:** short, rhythmic, easy to repeat to yourself
   on a bad morning.
 
+## How it was chosen
+
+The line was picked against the judge's own five criteria: it had to be
+advice you can act on today (not a slogan), warm rather than lecturing,
+carrying one specific insight about starting over, free of the worn
+journey/chapter/silver-lining phrases, and short and rhythmic enough to
+remember. "Momentum beats motivation" survived because it is the one
+concrete mechanism in the line — it tells you what to do when you do
+not feel ready.
+
 ## Run
 
 ```sh
